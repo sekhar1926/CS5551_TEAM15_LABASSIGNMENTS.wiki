@@ -21,7 +21,22 @@ To Create a Web app using angular JS,bootstrap
 Register page
 ![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/three.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/three.png?raw=true)
 
-a)OAuth Login & RegistrationCreate Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.)b)Storage:Use HTML5 Local storage to store login/ register details of users
+a)OAuth facebook login in our application
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/two.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/two.png?raw=true)
+
+b)Storage:Use HTML5 Local storage to store login/ register details of users
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/local%20storage.PNG?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/local%20storage.PNG?raw=true)
+
+2.Home Page 
+
+This  is a Mashup application which has speech to text and custom search api
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/four.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/four.png?raw=true)
+
+search results are fetched from google custom search api
+
 
 Requirements:
 
