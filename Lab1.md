@@ -49,7 +49,20 @@ Contact Page: Displaying our contact information.
 
 ![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/seven.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/seven.png?raw=true)
 
+4.User Interface
+we used bootstrap framework to our web app.
 
+5.Jslint
+
+we have checked our js code using jslint.
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/Screenshot%20(71).png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/Screenshot%20(71).png?raw=true)
+
+6.
+Created a repository  named "CS5551_team15_labassignments"
+Created 2 (Source and Documentation) directories in local GitHub and pushed it to remoterepository
+
+7.
 Requirements:
 
 1.Change the login username and password validation to your name and password
