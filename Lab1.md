@@ -37,6 +37,18 @@ This  is a Mashup application which has speech to text and custom search api
 
 search results are fetched from google custom search api
 
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/five.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/five.png?raw=true)
+
+3.About and Contact Pages
+
+About Page: describing our project idea
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/six.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/six.png?raw=true)
+
+Contact Page: Displaying our contact information. 
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/seven.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lAB1/DOCUMENTATION/seven.png?raw=true)
+
 
 Requirements:
 
