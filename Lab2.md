@@ -64,8 +64,30 @@
 
 ![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part1/Screenshot_20181012-133815.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part1/Screenshot_20181012-133815.png?raw=true)
 
+## Part2:
 
+### Requirements
+* Create an ionic mashup application of atleast two web services
+* Use atleast one cordova plugin
 
+* Login and Register Page
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/login_register.PNG?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/login_register.PNG?raw=true)
+* design
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233853.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233853.png?raw=true)
+
+* Home Page
+* We used a duckduckgo search api in our app
+* and text recognition app
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233911.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233911.png?raw=true)
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/home.PNG?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/home.PNG?raw=true)
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233926.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233926.png?raw=true)
+
+* Text recognition
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233932.png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Screenshot_20181012-233932.png?raw=true)
+
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Text.PNG?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Text.PNG?raw=true)
 
 
 
