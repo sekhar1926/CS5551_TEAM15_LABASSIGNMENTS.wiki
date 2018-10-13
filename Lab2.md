@@ -16,6 +16,8 @@
 **email:** vtpr9@mail.umkc.edu
 
 **class id:** 54
+
+**video url**:[https://drive.google.com/file/d/1rbDemSyWf6b43X6PGgZQKLGoDUKcoDgu/view?usp=sharing](https://drive.google.com/file/d/1rbDemSyWf6b43X6PGgZQKLGoDUKcoDgu/view?usp=sharing)
 ***
 
 
@@ -89,6 +91,25 @@
 
 ![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Text.PNG?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/LAB2/Documentation/part2/Text.PNG?raw=true)
 
+## Test cases
+1. email:non-empty correctly formatted ,password non empty, minimum 6 characters
+ 
+if login it should go to home page
 
+Status:pass
 
+2. email:non-empty incorrectly formatted ,password empty
+
+if login then it should not go to home page
+
+status:pass
+
+## contribution
+1.member1:50%
+
+2.member2:50%
+
+## References
+* icp6
+* icp7
 
