@@ -46,3 +46,5 @@ we imported map from rxjs . This will map the response from http request.
 We used bootswach superhero theme for our home page
 link:[style link](https://bootswatch.com/4/superhero/bootstrap.min.css)
 
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lab3/Documentation/Screenshot%20(134).png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lab3/Documentation/Screenshot%20(134).png?raw=true)
+
