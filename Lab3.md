@@ -4,7 +4,7 @@
 
 **Member 1**
 
-**Name:** Adisekhar raju uppalapati
+**Name:** Adisekhar Raju uppalapati
 
 **email:** auc2b@mail.umkc.edu
 
@@ -31,3 +31,18 @@ created a collection named votes for creating votes by user
 
 ## custom rest services for mongo crud operations
 ![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lab3/Documentation/Screenshot%20(131).png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lab3/Documentation/Screenshot%20(131).png?raw=true)
+
+## Accessing rest services on client side
+![https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lab3/Documentation/Screenshot%20(132).png?raw=true](https://github.com/sekhar1926/CS5551_TEAM15_LABASSIGNMENTS/blob/master/lab3/Documentation/Screenshot%20(132).png?raw=true)
+
+## Node modules
+
+RxJS: Reactive Extensions For JavaScript
+
+we imported map from rxjs . This will map the response from http request.
+
+## UI/UX
+
+We used bootswach superhero theme for our home page
+link:[style link](https://bootswatch.com/4/superhero/bootstrap.min.css)
+
