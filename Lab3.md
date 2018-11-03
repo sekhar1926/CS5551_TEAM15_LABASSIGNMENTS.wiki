@@ -17,7 +17,9 @@
 
 **class id:** 54
 
-##video link 👍 : [https://drive.google.com/file/d/1xkjl8RVrd-j8RA3FTtc9YjuVg8y6njGh/view?usp=sharing](https://drive.google.com/file/d/1xkjl8RVrd-j8RA3FTtc9YjuVg8y6njGh/view?usp=sharing)
+## video link 👍 : [https://drive.google.com/file/d/1xkjl8RVrd-j8RA3FTtc9YjuVg8y6njGh/view?usp=sharing](https://drive.google.com/file/d/1xkjl8RVrd-j8RA3FTtc9YjuVg8y6njGh/view?usp=sharing)
+
+## App url 👍 : [https://frightening-labyrinth-35313.herokuapp.com/](https://frightening-labyrinth-35313.herokuapp.com/)
 
 
 1.Database (MongoDB -Mlab)
